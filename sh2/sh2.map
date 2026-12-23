@@ -1,0 +1,150 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt.o)
+                              main.o (___ashiftrt_r4_6)
+/usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt_n.o)
+                              ss.o (___ashrsi3)
+/usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftlt.o)
+                              main.o (___ashlsi3_r0)
+/usr/lib/gcc/sh-elf/13/m2/libgcc.a(_lshiftrt.o)
+                              main.o (___lshrsi3_r0)
+/usr/lib/gcc/sh-elf/13/m2/libgcc.a(_sdivsi3.o)
+                              main.o (___sdivsi3)
+/usr/lib/gcc/sh-elf/13/m2/libgcc.a(_udivsi3.o)
+                              main.o (___udivsi3)
+
+Discarded input sections
+
+ .comment       0x00000000       0x33 main.o
+ .comment       0x00000000       0x33 ss.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD crt0.o
+LOAD main.o
+LOAD ss.o
+LOAD bgdata.o
+LOAD /usr/lib/gcc/sh-elf/13/m2/libgcc.a
+                0x06000000                        . = 0x6000000
+
+.text           0x06000000    0x3cf70
+ *(.text.start)
+ .text.start    0x06000000      0x328 crt0.o
+                0x06000000                _start
+ *(.text .text.*)
+ .text          0x06000328        0x0 crt0.o
+ .text          0x06000328     0x18b0 main.o
+                0x060013b0                _ss_flip
+                0x060013ec                _ss_wait_vblank
+                0x0600142c                _master_main
+                0x060019cc                _slave_dma_isr
+                0x06001b20                _slave_main
+ .text          0x06001bd8     0x2bc4 ss.o
+                0x06003a28                _memcpy
+                0x06003a44                _ss_slave_poll
+                0x06003b00                _ss_run
+ .text          0x0600479c        0x0 bgdata.o
+ .text          0x0600479c       0x52 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt.o)
+                0x0600479c                ___ashiftrt_r4_31
+                0x0600479c                ___ashiftrt_r4_32
+                0x060047a2                ___ashiftrt_r4_30
+                0x060047a4                ___ashiftrt_r4_29
+                0x060047a6                ___ashiftrt_r4_28
+                0x060047a8                ___ashiftrt_r4_27
+                0x060047aa                ___ashiftrt_r4_26
+                0x060047ac                ___ashiftrt_r4_25
+                0x060047ae                ___ashiftrt_r4_24
+                0x060047b6                ___ashiftrt_r4_23
+                0x060047b8                ___ashiftrt_r4_22
+                0x060047ba                ___ashiftrt_r4_21
+                0x060047bc                ___ashiftrt_r4_20
+                0x060047be                ___ashiftrt_r4_19
+                0x060047c0                ___ashiftrt_r4_18
+                0x060047c2                ___ashiftrt_r4_17
+                0x060047c4                ___ashiftrt_r4_16
+                0x060047ca                ___ashiftrt_r4_15
+                0x060047cc                ___ashiftrt_r4_14
+                0x060047ce                ___ashiftrt_r4_13
+                0x060047d0                ___ashiftrt_r4_12
+                0x060047d2                ___ashiftrt_r4_11
+                0x060047d4                ___ashiftrt_r4_10
+                0x060047d6                ___ashiftrt_r4_9
+                0x060047d8                ___ashiftrt_r4_8
+                0x060047da                ___ashiftrt_r4_7
+                0x060047dc                ___ashiftrt_r4_6
+                0x060047de                ___ashiftrt_r4_5
+                0x060047e0                ___ashiftrt_r4_4
+                0x060047e2                ___ashiftrt_r4_3
+                0x060047e4                ___ashiftrt_r4_2
+                0x060047e6                ___ashiftrt_r4_1
+                0x060047ea                ___ashiftrt_r4_0
+ *fill*         0x060047ee        0x2 
+ .text          0x060047f0       0x80 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt_n.o)
+                0x060047f0                ___ashrsi3
+ .text          0x06004870       0xbc /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftlt.o)
+                0x06004870                ___ashlsi3
+                0x06004874                ___ashlsi3_r0
+ .text          0x0600492c       0xbc /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_lshiftrt.o)
+                0x0600492c                ___lshrsi3
+                0x06004930                ___lshrsi3_r0
+ .text          0x060049e8       0xa0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_sdivsi3.o)
+                0x060049e8                ___sdivsi3
+ .text          0x06004a88       0x6c /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_udivsi3.o)
+                0x06004aaa                ___udivsi3
+ *(.rodata .rodata.*)
+ .rodata        0x06004af4       0xd4 main.o
+ .rodata        0x06004bc8      0x294 ss.o
+ *fill*         0x06004e5c        0x4 
+ .rodata        0x06004e60    0x38100 bgdata.o
+                0x06004e60                _bg_pal
+                0x06005060                _bg_segs
+                0x0600bcf0                _bg_map
+                0x0602c2f0                _bg_map_end
+                0x0602c2f0                _pcm_data
+ *(.data .data.* .sdata .sdata.*)
+ .data          0x0603cf60        0x0 crt0.o
+ .data          0x0603cf60        0x0 main.o
+ .data          0x0603cf60        0x4 ss.o
+ .data          0x0603cf64        0x0 bgdata.o
+ .data          0x0603cf64        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt.o)
+ .data          0x0603cf64        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt_n.o)
+ .data          0x0603cf64        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftlt.o)
+ .data          0x0603cf64        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_lshiftrt.o)
+ .data          0x0603cf64        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_sdivsi3.o)
+ .data          0x0603cf64        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_udivsi3.o)
+                0x0603cf70                        . = ALIGN (0x10)
+ *fill*         0x0603cf64        0xc 
+                0x0603cf70                        __image_end = .
+
+.bss            0x0603cf70     0x10a4
+                0x0603cf70                        __bss_start = .
+ *(.bss .bss.* COMMON)
+ .bss           0x0603cf70        0x0 crt0.o
+ .bss           0x0603cf70      0xf70 main.o
+                0x0603cf70                _row_key_mem
+ .bss           0x0603dee0      0x134 ss.o
+ .bss           0x0603e014        0x0 bgdata.o
+ .bss           0x0603e014        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt.o)
+ .bss           0x0603e014        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftrt_n.o)
+ .bss           0x0603e014        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_ashiftlt.o)
+ .bss           0x0603e014        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_lshiftrt.o)
+ .bss           0x0603e014        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_sdivsi3.o)
+ .bss           0x0603e014        0x0 /usr/lib/gcc/sh-elf/13/m2/libgcc.a(_udivsi3.o)
+                0x0603e014                        . = ALIGN (0x4)
+                0x0603e014                        __bss_end = .
+
+.rela.dyn       0x0603e014        0x0
+ .rela.text.start
+                0x0603e014        0x0 crt0.o
+
+/DISCARD/
+ *(.comment)
+ *(.note*)
+ *(.eh_frame)
+                0x00000001                        ASSERT ((__bss_end <= 0x603e100), SH-2 program does not fit in SDRAM below the stacks)
+OUTPUT(sh2.elf elf32-sh)
